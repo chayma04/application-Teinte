@@ -1,0 +1,93 @@
+name: teinte
+description: "AI-Powered Skin Tone & Style Advisor"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+
+  # Supabase
+
+  # Navigation
+  go_router: ^15.1.3
+
+  # Camera & image
+  camera: ^0.11.0+6
+  image_picker: ^1.1.2
+
+  # On-device ML
+  google_mlkit_face_detection: ^0.14.0
+
+  # Image processing (for pixel sampling)
+  image: ^4.5.3
+
+  # HTTP for Groq API
+  http: ^1.3.0
+
+  # Local storage for caching
+  shared_preferences: ^2.5.3
+
+  # Secure storage for tokens/sensitive data
+  flutter_secure_storage: ^9.2.4
+
+  # UI helpers
+  flutter_svg: ^2.0.17
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+
+  # Permissions
+  permission_handler: ^11.4.0
+
+  # Path provider
+  path_provider: ^2.1.5
+
+  # intl for date formatting
+  intl: ^0.20.2
+
+  # dotenv for environment variables
+  flutter_dotenv: ^5.2.0
+
+  # UUID generation
+  uuid: ^4.6.0
+
+  # Share / export
+  share_plus: ^10.1.4
+  firebase_core: ^5.0.0
+  firebase_auth: ^7.0.0
+  cloud_firestore: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # BLoC testing
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - .env
+
+  fonts:
+    - family: Playfair Display
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-VariableFont.ttf
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-VariableFont.ttf

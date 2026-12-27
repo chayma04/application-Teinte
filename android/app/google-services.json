@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809748820651",
+    "project_id": "teinte-my",
+    "storage_bucket": "teinte-my.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809748820651:android:8814fa2957e097adbefdee",
+        "android_client_info": {
+          "package_name": "com.teinte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF3UcNMzBCwh2WNoWIZwqh_jIAnfgOUKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
